@@ -1,0 +1,14 @@
+{
+  "id": "sp-task-session-tracker",
+  "name": "Task Session Tracker",
+  "version": "0.1.0",
+  "manifestVersion": 1,
+  "minSupVersion": "20.3.0",
+  "author": "Ben",
+  "description": "Record timer sessions, review a week of start and end times, and export CSV.",
+  "iFrame": true,
+  "uiKit": false,
+  "hooks": ["currentTaskChange"],
+  "permissions": ["showIndexHtmlAsView", "getAllProjects", "getTasks", "persistDataSynced", "loadSyncedData", "listSyncedDataKeys", "showSnack"],
+  "dataSharing": []
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Session Tracker</title>
+  <style>/* styles */</style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Task Session Tracker</h1>
+      <button id="export" disabled>Export CSV</button>
+    </header>
+    <nav aria-label="Week">
+      <button id="prev" aria-label="Previous week">‹</button>
+      <strong id="range" aria-live="polite"></strong>
+      <button id="next" aria-label="Next week">›</button>
+      <button id="today">Today</button>
+    </nav>
+    <div class="scroll">
+      <table aria-label="Task sessions">
+        <thead><tr><th>Date</th><th>Project</th><th>Task</th><th>Start</th><th>End</th><th>Duration</th></tr></thead>
+        <tbody id="entries"></tbody>
+        <tfoot><tr><th colspan="5">Weekly total</th><td id="total">—</td></tr></tfoot>
+      </table>
+    </div>
+    <p id="status" role="status">Loading sessions…</p>
+  </main>
+  <script>/* application */</script>
+</body>
+</html>
